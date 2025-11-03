@@ -3,7 +3,7 @@
 CONFIG_DIR="$HOME/.config/nvim-unity"
 CONFIG_FILE="$CONFIG_DIR/config.json"
 NVIM_PATH="nvim"
-SOCKET="/tmp/unity2025.sock"
+SOCKET="$HOME/.cache/nvimunity.sock"
 
 mkdir -p "$CONFIG_DIR"
 
